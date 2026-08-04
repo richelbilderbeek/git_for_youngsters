@@ -1,16 +1,16 @@
-site_name: git for youngstes
+site_name: git for youngsters
 
 repo_url: https://github.com/richelbilderbeek/git_for_youngsters
 edit_uri: blob/main/docs/
 
 nav:
-  - Välkommen: README.md
-  - Kapitel: chapters/README.md
-  - Böcker: books/README.md
-  - Lektionskort: lesson_cards/README.md
-  - Vanliga frågor: faq.md
+  - Welcome: README.md
+  - Chapters: chapters/README.md
+  - Books: books/README.md
+  - Lesson cards: lesson_cards/README.md
+  - Frequently asked questions: faq.md
   - Misc:
-    - Bidragsgivarna: acknowledgements.md
+    - Acknowledgements: acknowledgements.md
     - Code of conduct: CODE_OF_CONDUCT.md
     - Contributing: CONTRIBUTING.md
     - Scripts: scripts/README.md
@@ -24,7 +24,7 @@ theme:
     text: Lato
     code: JetBrains Mono
   palette:
-    primary: darkblue
+    primary: orange
 
   # Keyboard shortcuts for navigation, from https://www.mkdocs.org/user-guide/choosing-your-theme/
   shortcuts:
@@ -33,7 +33,7 @@ theme:
     previous: 80 # p
     search: 83   # s
 
-  logo: logos/processing4_logo.png
+  logo: logos/git_logo.png
 
   features:
     - toc.integrate
