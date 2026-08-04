@@ -5,21 +5,21 @@ by writing a simple program with a team.
 
 
 ![](emoji_bowtie.png) | A fairytale is a story in which anything can happen
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 ## 7.1 Exercise 1
 
 On Codeberg, create a new repository.
 
 ![](emoji_sunglasses.png) | Easy peasy!
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 7.2 Adding Collaborators
 
 ![](emoji_bowtie.png) | A Collaborator is someone in your team
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 To add Collaborators, in your repo, click on 'Settings' (at the top right),
 then click on the 'Collaborators' tab.
@@ -32,14 +32,14 @@ with. They too can now modify the code.
 Add at least 1 Collaborator.
 
 ![](emoji_sunglasses.png) | Add me, I am the best!
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 7.4 Clone the repo
 
 ![](emoji_bowtie.png) | You already know this
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 Clone the repository on your computer:
 
@@ -76,8 +76,8 @@ You can run it by clicking on 'Run'.
 
 ## 7.7 Exercise 4
 
- * Save the Processing program above in the folder of your repository
- * Upload it
+* Save the Processing program above in the folder of your repository
+* Upload it
 
 \pagebreak
 
@@ -112,11 +112,11 @@ With Processing, you can edit the code.
 
 Make something pretty together!
 
-Each team member must 
+Each team member must
 
- * add one line of code at a time
- * `add`, `commit` and `push` it
- * at least 5 commits per team member
+* add one line of code at a time
+* `add`, `commit` and `push` it
+* at least 5 commits per team member
 
 Below is some example code:
 

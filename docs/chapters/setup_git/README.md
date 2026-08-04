@@ -3,7 +3,7 @@
 In this chapter, we are going to install the program to work with `git`.
 
 ![](emoji_bowtie.png) | `git` is a version control system
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
@@ -23,7 +23,7 @@ git --help
 If you get the manual of `git`, go to exercise 3
 
 ![](emoji_bowtie.png) | `git` is created by the same programmer that made Linux
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 ### 1.1.2 Exercise 1 for Windows
 
@@ -37,7 +37,7 @@ and you can go to exercise 3.
 
 We need to install `git`
 
-### 1.2.1 Exercise 2 for Linux 
+### 1.2.1 Exercise 2 for Linux
 
 If you have Linux, start a Terminal and do
 
@@ -46,15 +46,15 @@ sudo apt install git
 ```
 
 ![](emoji_sunglasses.png) | Linux is easiest :-)
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
-Type in the root password and `git` is installed. 
+Type in the root password and `git` is installed.
 
 Go to exercise 1 to check that it worked.
 
 ### 1.2.2 Exercise 2 for Windows
 
-If you have Windows or Mac, install Git Bash 
+If you have Windows or Mac, install Git Bash
 at [https://git-scm.com/downloads](https://git-scm.com/downloads).
 
 ![](git_scm_full.png)
@@ -85,7 +85,7 @@ git config --global user.email richel@richelbilderbeek.nl
 ```
 
 ![](emoji_bowtie.png) | You only need to do this once
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
@@ -119,5 +119,5 @@ richel@richelbilderbeek.nl
 ```
 
 ![](emoji_sunglasses.png) | Luckily, this only needs to be done once
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 

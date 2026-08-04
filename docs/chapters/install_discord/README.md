@@ -3,13 +3,13 @@
 In this chapter, we install Discord
 
 ![](emoji_bowtie.png) | With Discord, we can talk to one another online
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 3.1 Exercise 1
 
-Go to the Discord homepage at 
+Go to the Discord homepage at
 [https://discord.com/download](https://discord.com/download)
 
 ![](discord_homepage_with_border.png)
@@ -17,7 +17,7 @@ Go to the Discord homepage at
 > The Discord homepage
 
 ![](emoji_bowtie.png) | Discord is used mostly by games and Twitch streamers
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
@@ -26,7 +26,7 @@ Go to the Discord homepage at
 At the Discord homepage, click in 'Install' to install Discord.
 
 ![](emoji_smiley.png) | Installing Discord is easy
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
@@ -39,10 +39,10 @@ Start Discord. You will see the Discord dashboard:
 > The Discord dashboard
 
 ![](emoji_sunglasses.png) | After a while, you have many cool Discord servers here
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 ![](emoji_bowtie.png) | Discord is big, take your time to look around
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
@@ -51,10 +51,10 @@ Start Discord. You will see the Discord dashboard:
 Time to add a Discord friend.
 
 Click on 'Add Friend' and fill in a username from someone you
-know, for example `richelbilderbeek#9002`. 
+know, for example `richelbilderbeek#9002`.
 
 ![](emoji_smiley.png) | Hopefully, you have picked a good Discord username yourself
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
@@ -67,7 +67,7 @@ Ask your Discord friend to invite you to the Discord server.
 You will get a PM with an Invite link. Click that link.
 
 ![](emoji_bowtie.png) | One can also use a direct Invite link to the server
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
@@ -80,9 +80,8 @@ On our Discord server, say something at 'The Big Table' channel.
 > Our Discord server
 
 ![](emoji_bowtie.png) | A Discord server can do many things, take your time to look around
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 ![](emoji_sunglasses.png) | Of course, I will say the coolest thing!
-:-------------:|:----------------------------------------: 
-
+:-------------:|:----------------------------------------:
 

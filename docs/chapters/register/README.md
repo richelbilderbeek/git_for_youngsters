@@ -3,13 +3,13 @@
 In this chapter, we will register and sign in to Codeberg.
 
 ![](emoji_bowtie.png) | Codeberg hosts git repositories for free
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 2.1 Exercise 1
 
-To register, go to [https://codeberg.org/](https://codeberg.org/) 
+To register, go to [https://codeberg.org/](https://codeberg.org/)
 and click on 'Register'.
 
 ![](register_with_border.png)
@@ -17,7 +17,7 @@ and click on 'Register'.
 Do so.
 
 ![](emoji_sunglasses.png) | Of course, Codeberg needs to know how cool I am
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
@@ -31,7 +31,7 @@ to sign in:
 Do so, you will be taken to the Dashboard.
 
 ![](emoji_sunglasses.png) | Of couse, Codeberg is happy to let me in
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 

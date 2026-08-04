@@ -1,6 +1,6 @@
 # Lesson card
 
- * Lesson card: [PDF](lesson_card.pdf) [ODT](lesson_card.odt)
+* Lesson card: [PDF](lesson_card.pdf) [ODT](lesson_card.odt)
 
 ## Logos
 

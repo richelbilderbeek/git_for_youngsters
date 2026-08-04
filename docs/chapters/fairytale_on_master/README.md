@@ -4,21 +4,21 @@ In this chapter, we are going to use the basic `git` workflow
 by writing a fairytale with a team.
 
 ![](emoji_bowtie.png) | A fairytale is a story in which anything can happen
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 ## 6.1 Exercise 1
 
 On Codeberg, create a new repository.
 
 ![](emoji_sunglasses.png) | Easy peasy!
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 6.2 Adding Collaborators
 
 ![](emoji_bowtie.png) | A Collaborator is someone in your team
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 To add Collaborators, in your repo, click on 'Settings' (at the top right),
 then click on the 'Collaborators' tab.
@@ -31,14 +31,14 @@ with. They too can now modify the text.
 Add at least 1 Collaborator.
 
 ![](emoji_sunglasses.png) | Add me, I am the best!
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 6.4 Basic workflow
 
 ![](emoji_bowtie.png) | You already know this
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 Clone the repository on your computer:
 
@@ -71,11 +71,11 @@ notepad README.md
 ```
 
 ![](emoji_bowtie.png) | Fairytales usually start with 'Once upon a time'
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 
 ![](emoji_smiley.png) | Fairytales usually end with 'And they lived happily ever after'
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 
 Do `add`, `commit`, `push`:
@@ -88,21 +88,21 @@ git push
 
 ## 6.5 Exercise 3
 
-Each team member must 
+Each team member must
 
- * add a sentence to the fairytale
- * `add`, `commit` and `push` it
+* add a sentence to the fairytale
+* `add`, `commit` and `push` it
 
 If something goes wrong, go to the next paragraph.
 
 ![](emoji_smiley.png) | The story is unimportant here
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 6.6 `git pull`
 
-If at `git push` you get a long text similar to below, 
+If at `git push` you get a long text similar to below,
 you need to update your local repository, see below that :-)
 
 ```
@@ -118,7 +118,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
 
 ![](emoji_bowtie.png) | If you read the text, you can read you should do a `git pull`
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 The reason for this text is,
 when you work together, it can be that the version on your computer is
@@ -130,21 +130,21 @@ git pull
 ```
 
 ![](emoji_bowtie.png) | Tip: you can never do `git pull` too often
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 ![](emoji_bowtie.png) | Tip: when in doubt, do `git pull`
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 6.7 Exercise 4
 
-At the same time, each team member must 
+At the same time, each team member must
 
- * add a sentence to the fairytale
- * `add`, `commit` and `push` it
- * get the message that suggests to do `git pull`
- * do a `git pull`
+* add a sentence to the fairytale
+* `add`, `commit` and `push` it
+* get the message that suggests to do `git pull`
+* do a `git pull`
 
 If you get an error message like below, move on to the next paragraph.
 
@@ -153,7 +153,7 @@ CONFLICT (content): Merge conflict in README.md
 ```
 
 ![](emoji_computer.png) | If your team works smart, there will be few merge conflicts
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 
 \pagebreak
 
@@ -237,5 +237,5 @@ Also, each person must have solved one merge conflict.
 If you get no merge conflicts, **cause** them.
 
 ![](emoji_bowtie.png) | We work on a fairytale, as that 'always works' (unlike code)
-:-------------:|:----------------------------------------: 
+:-------------:|:----------------------------------------:
 

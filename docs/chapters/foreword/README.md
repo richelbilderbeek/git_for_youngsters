@@ -21,10 +21,10 @@ This book is licensed with CC-BY-NC-SA.
 
 With this booklet, you can do what you want,
 as long as you refer to the original website
-[https://codeberg.org/richelbilderbeek/git_for_youngsters]https://codeberg.org/richelbilderbeek/git_for_youngsters).
+[https://codeberg.org/richelbilderbeek/git_for_youngsters]<https://codeberg.org/richelbilderbeek/git_for_youngsters>).
 This booklet will always be free, both as in beer and freedom.
 
 This book is a bit sloppy.
 There are typosd and th*e layout a*lso i`s not al`w**ays pretty**.
-Because this book is hosted on Codeberg, 
+Because this book is hosted on Codeberg,
 everyone can help at making this book a bit less sloppy.
