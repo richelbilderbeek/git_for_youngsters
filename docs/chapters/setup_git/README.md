@@ -2,7 +2,7 @@
 
 In this chapter, we are going to install the program to work with `git`.
 
-![](emoji_bowtie.png) | `git` is a version control system
+![Smiley with a bowtie](emoji_bowtie.png) | `git` is a version control system
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -16,13 +16,13 @@ First, we check if `git` is already installed.
 
 If you have Linux or Mac, open a Terminal and type:
 
-```
+```bash
 git --help
 ```
 
 If you get the manual of `git`, go to exercise 3
 
-![](emoji_bowtie.png) | `git` is created by the same programmer that made Linux
+![Smiley with a bowtie](emoji_bowtie.png) | `git` is created by the same programmer that made Linux
 :-------------:|:----------------------------------------:
 
 ### 1.1.2 Exercise 1 for Windows
@@ -41,11 +41,11 @@ We need to install `git`
 
 If you have Linux, start a Terminal and do
 
-```
+```bash
 sudo apt install git
 ```
 
-![](emoji_sunglasses.png) | Linux is easiest :-)
+![Smiley with sunglasses](emoji_sunglasses.png) | Linux is easiest :-)
 :-------------:|:----------------------------------------:
 
 Type in the root password and `git` is installed.
@@ -57,7 +57,7 @@ Go to exercise 1 to check that it worked.
 If you have Windows or Mac, install Git Bash
 at [https://git-scm.com/downloads](https://git-scm.com/downloads).
 
-![](git_scm_full.png)
+![`https://git-scm.com`](git_scm_full.png)
 
 When installing, use all default settings.
 
@@ -71,7 +71,7 @@ We need to tell `git` who we are.
 
 Start Git Bash or a terminal and tell `git` who you are:
 
-```
+```bash
 git config --global user.name [username]
 git config --global user.email [email]
 ```
@@ -79,12 +79,12 @@ git config --global user.email [email]
 where `[username]` is your Codeberg username, and `[email]` is the email
 you set in your Codeberg profile. As an example:
 
-```
-git config --global user.name richelbilderbeek
-git config --global user.email richel@richelbilderbeek.nl
+```bash
+git config --global user.name sven
+git config --global user.email sven@gmail.com
 ```
 
-![](emoji_bowtie.png) | You only need to do this once
+![Smiley with a bowtie](emoji_bowtie.png) | You only need to do this once
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -95,7 +95,7 @@ In the Terminal or Git Bash, prove you told `git` who you are:
 
 Type
 
-```
+```bash
 git config --global user.name
 ```
 
@@ -103,7 +103,7 @@ and your Codeberg username should appear.
 
 Type
 
-```
+```bash
 git config --global user.email
 ```
 
@@ -111,13 +111,13 @@ and your Codeberg email should appear.
 
 As an example, this is how it can look like:
 
-```
+```bash
 $ git config --global user.name
 richelbilderbeek
 $ git config --global user.email
 richel@richelbilderbeek.nl
 ```
 
-![](emoji_sunglasses.png) | Luckily, this only needs to be done once
+![Smiley with sunglasses](emoji_sunglasses.png) | Luckily, this only needs to be done once
 :-------------:|:----------------------------------------:
 

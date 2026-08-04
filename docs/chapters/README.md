@@ -27,6 +27,6 @@ Chp|Description
 
 Other folders:
 
-* [Foreword](./foreword/README.md)
-* [Lesson card](./lesson_card/README.md)
+- [Foreword](./foreword/README.md)
+- [Lesson card](./lesson_card/README.md)
 

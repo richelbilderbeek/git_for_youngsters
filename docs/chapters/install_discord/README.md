@@ -2,7 +2,7 @@
 
 In this chapter, we install Discord
 
-![](emoji_bowtie.png) | With Discord, we can talk to one another online
+![Smiley with a bowtie](emoji_bowtie.png) | With Discord, we can talk to one another online
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -12,11 +12,11 @@ In this chapter, we install Discord
 Go to the Discord homepage at
 [https://discord.com/download](https://discord.com/download)
 
-![](discord_homepage_with_border.png)
+![Discord homepage](discord_homepage_with_border.png)
 
 > The Discord homepage
 
-![](emoji_bowtie.png) | Discord is used mostly by games and Twitch streamers
+![Smiley with a bowtie](emoji_bowtie.png) | Discord is used mostly by games and Twitch streamers
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -25,7 +25,7 @@ Go to the Discord homepage at
 
 At the Discord homepage, click in 'Install' to install Discord.
 
-![](emoji_smiley.png) | Installing Discord is easy
+![Smiley](emoji_smiley.png) | Installing Discord is easy
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -34,14 +34,14 @@ At the Discord homepage, click in 'Install' to install Discord.
 
 Start Discord. You will see the Discord dashboard:
 
-![](discord_dashboard_with_border.png)
+![The Discord dashboard](discord_dashboard_with_border.png)
 
 > The Discord dashboard
 
-![](emoji_sunglasses.png) | After a while, you have many cool Discord servers here
+![Smiley with sunglasses](emoji_sunglasses.png) | After a while, you have many cool Discord servers here
 :-------------:|:----------------------------------------:
 
-![](emoji_bowtie.png) | Discord is big, take your time to look around
+![Smiley with a bowtie](emoji_bowtie.png) | Discord is big, take your time to look around
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -53,7 +53,7 @@ Time to add a Discord friend.
 Click on 'Add Friend' and fill in a username from someone you
 know, for example `richelbilderbeek#9002`.
 
-![](emoji_smiley.png) | Hopefully, you have picked a good Discord username yourself
+![Smiley](emoji_smiley.png) | Hopefully, you have picked a good Discord username yourself
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -66,7 +66,7 @@ Ask your Discord friend to invite you to the Discord server.
 
 You will get a PM with an Invite link. Click that link.
 
-![](emoji_bowtie.png) | One can also use a direct Invite link to the server
+![Smiley with a bowtie](emoji_bowtie.png) | One can also use a direct Invite link to the server
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -75,13 +75,13 @@ You will get a PM with an Invite link. Click that link.
 
 On our Discord server, say something at 'The Big Table' channel.
 
-![](discord_server_with_border.png)
+![Our Discord server](discord_server_with_border.png)
 
 > Our Discord server
 
-![](emoji_bowtie.png) | A Discord server can do many things, take your time to look around
+![Smiley with a bowtie](emoji_bowtie.png) | A Discord server can do many things, take your time to look around
 :-------------:|:----------------------------------------:
 
-![](emoji_sunglasses.png) | Of course, I will say the coolest thing!
+![Smiley with sunglasses](emoji_sunglasses.png) | Of course, I will say the coolest thing!
 :-------------:|:----------------------------------------:
 

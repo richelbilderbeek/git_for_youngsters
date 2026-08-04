@@ -3,21 +3,21 @@
 In this chapter, we are going to use the basic `git` workflow
 by writing a fairytale with a team.
 
-![](emoji_bowtie.png) | A fairytale is a story in which anything can happen
+![Smiley with a bowtie](emoji_bowtie.png) | A fairytale is a story in which anything can happen
 :-------------:|:----------------------------------------:
 
 ## 6.1 Exercise 1
 
 On Codeberg, create a new repository.
 
-![](emoji_sunglasses.png) | Easy peasy!
+![Smiley with sunglasses](emoji_sunglasses.png) | Easy peasy!
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 6.2 Adding Collaborators
 
-![](emoji_bowtie.png) | A Collaborator is someone in your team
+![Smiley with a bowtie](emoji_bowtie.png) | A Collaborator is someone in your team
 :-------------:|:----------------------------------------:
 
 To add Collaborators, in your repo, click on 'Settings' (at the top right),
@@ -30,57 +30,57 @@ with. They too can now modify the text.
 
 Add at least 1 Collaborator.
 
-![](emoji_sunglasses.png) | Add me, I am the best!
+![Smiley with sunglasses](emoji_sunglasses.png) | Add me, I am the best!
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 6.4 Basic workflow
 
-![](emoji_bowtie.png) | You already know this
+![Smiley with a bowtie](emoji_bowtie.png) | You already know this
 :-------------:|:----------------------------------------:
 
 Clone the repository on your computer:
 
-```
+```bash
 git clone [repo_url]
 ```
 
 For example,
 
-```
+```bash
 git clone https://codeberg.org/richelbilderbeek/iloverichel
 ```
 
 Navigate into the folder of that repository:
 
-```
+```bash
 cd [repo_name]
 ```
 
 For example,
 
-```
+```bash
 cd iloverichel
 ```
 
 Modify the `README.md`, for example
 
-```
+```bash
 notepad README.md
 ```
 
-![](emoji_bowtie.png) | Fairytales usually start with 'Once upon a time'
+![Smiley with a bowtie](emoji_bowtie.png) | Fairytales usually start with 'Once upon a time'
 :-------------:|:----------------------------------------:
 
 
-![](emoji_smiley.png) | Fairytales usually end with 'And they lived happily ever after'
+![Smiley](emoji_smiley.png) | Fairytales usually end with 'And they lived happily ever after'
 :-------------:|:----------------------------------------:
 
 
 Do `add`, `commit`, `push`:
 
-```
+```bash
 git add .
 git commit -m "Improve"
 git push
@@ -90,12 +90,12 @@ git push
 
 Each team member must
 
-* add a sentence to the fairytale
-* `add`, `commit` and `push` it
+- add a sentence to the fairytale
+- `add`, `commit` and `push` it
 
 If something goes wrong, go to the next paragraph.
 
-![](emoji_smiley.png) | The story is unimportant here
+![Smiley](emoji_smiley.png) | The story is unimportant here
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -105,7 +105,7 @@ If something goes wrong, go to the next paragraph.
 If at `git push` you get a long text similar to below,
 you need to update your local repository, see below that :-)
 
-```
+```bash
 richel@N141CU:~/codeberg/git_for_youngsters$ git push
 To https://codeberg.org/richelbilderbeek/git_for_youngsters.git
  ! [rejected]        master -> master (fetch first)
@@ -117,7 +117,7 @@ hint: (e.g., 'git pull ...') before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
 
-![](emoji_bowtie.png) | If you read the text, you can read you should do a `git pull`
+![Smiley with a bowtie](emoji_bowtie.png) | If you read the text, you can read you should do a `git pull`
 :-------------:|:----------------------------------------:
 
 The reason for this text is,
@@ -125,14 +125,14 @@ when you work together, it can be that the version on your computer is
 outdated: a Collaborator can have `push`ed a new version as well.
 To update, do:
 
-```
+```bash
 git pull
 ```
 
-![](emoji_bowtie.png) | Tip: you can never do `git pull` too often
+![Smiley with a bowtie](emoji_bowtie.png) | Tip: you can never do `git pull` too often
 :-------------:|:----------------------------------------:
 
-![](emoji_bowtie.png) | Tip: when in doubt, do `git pull`
+![Smiley with a bowtie](emoji_bowtie.png) | Tip: when in doubt, do `git pull`
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -141,18 +141,18 @@ git pull
 
 At the same time, each team member must
 
-* add a sentence to the fairytale
-* `add`, `commit` and `push` it
-* get the message that suggests to do `git pull`
-* do a `git pull`
+- add a sentence to the fairytale
+- `add`, `commit` and `push` it
+- get the message that suggests to do `git pull`
+- do a `git pull`
 
 If you get an error message like below, move on to the next paragraph.
 
-```
+```bash
 CONFLICT (content): Merge conflict in README.md
 ```
 
-![](emoji_computer.png) | If your team works smart, there will be few merge conflicts
+![Computer](emoji_computer.png) | If your team works smart, there will be few merge conflicts
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -165,14 +165,14 @@ sure what to do, it will give you a merge conflict.
 
 For example, assume `README.md` is:
 
-```
+```bash
 To be
 or not to be
 ```
 
 One person changes this to:
 
-```
+```bash
 To be
 a dinosaur
 or not to be
@@ -180,7 +180,7 @@ or not to be
 
 The second person, however, changes his/her version of `README.md` to:
 
-```
+```bash
 To be a crocodile
 or not to be
 ```
@@ -189,7 +189,7 @@ When the first person pushes his/her work, there is no problem.
 A problem will arise when the second person tries to push (which fails),
 then pulls: a merge conflict. This looks similar to this:
 
-```
+```bash
 richel@N141CU:~/codeberg/git_for_youngsters$ git pull
 remote: Enumerating objects: 5, done.
 remote: Counting objects: 100% (5/5), done.
@@ -207,7 +207,7 @@ The second person, with the merge conflict, needs to solve this.
 This can be done by editing `README.md`.
 It will look similar to:
 
-```
+```bash
 <<<<<<<<<<<<
 To be
 a dinosaur
@@ -223,7 +223,7 @@ and can be deleted like any other text.
 The second person now needs to **think** and change the text to whatever
 is best, for example, to:
 
-```
+```bash
 To be a crocodile or dinosaur 
 or not to be
 ```
@@ -236,6 +236,6 @@ Work together on a fairytale, with 5 commits per person.
 Also, each person must have solved one merge conflict.
 If you get no merge conflicts, **cause** them.
 
-![](emoji_bowtie.png) | We work on a fairytale, as that 'always works' (unlike code)
+![Smiley with a bowtie](emoji_bowtie.png) | We work on a fairytale, as that 'always works' (unlike code)
 :-------------:|:----------------------------------------:
 

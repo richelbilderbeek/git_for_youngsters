@@ -2,12 +2,12 @@
 
 Here a list of useful commands:
 
-```
+```bash
 git checkout develop
 git pull
 git checkout richel
 git merge develop
 ```
 
-![](branches_workflow.png)
+![git workflow when using branches](branches_workflow.png)
 

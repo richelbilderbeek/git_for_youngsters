@@ -2,7 +2,7 @@
 
 Here a list of useful commands:
 
-```
+```bash
 git clone https://codeberg.org/richelbilderbeek/iloverichel
 cd iloverichel
 mousepad README.md
@@ -12,4 +12,4 @@ git push
 git pull
 ```
 
-![](git_basic_workflow.png)
+![git basic workflow](git_basic_workflow.png)
