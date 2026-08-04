@@ -9,8 +9,8 @@ Chp|Description
 .  |**Newbie team**
 4  |[Create a repository](./create_repo/README.md)
 5  |[Monologue](./monologue/README.md)
-6  |[Fairytale on `master`](./fairytale_on_master/README.md)
-7  |['Hello world' on `master`](./hello_world_on_master/README.md)
+6  |[Fairytale on `main`](./fairytale_on_main/README.md)
+7  |['Hello world' on `main`](./hello_world_on_main/README.md)
 
 <!--
 

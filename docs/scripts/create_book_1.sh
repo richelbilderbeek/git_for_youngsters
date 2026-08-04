@@ -20,8 +20,8 @@ cp ../chapters/register/*.*              $build_folder ; mv $build_folder/README
 cp ../chapters/install_discord/*.*       $build_folder ; mv $build_folder/README.md $build_folder/README_03.md
 cp ../chapters/create_repo/*.*           $build_folder ; mv $build_folder/README.md $build_folder/README_04.md
 cp ../chapters/monologue/*.*             $build_folder ; mv $build_folder/README.md $build_folder/README_05.md
-cp ../chapters/fairytale_on_master/*.*   $build_folder ; mv $build_folder/README.md $build_folder/README_06.md
-cp ../chapters/hello_world_on_master/*.* $build_folder ; mv $build_folder/README.md $build_folder/README_07.md
+cp ../chapters/fairytale_on_main/*.*   $build_folder ; mv $build_folder/README.md $build_folder/README_06.md
+cp ../chapters/hello_world_on_main/*.* $build_folder ; mv $build_folder/README.md $build_folder/README_07.md
 
 
 cd $build_folder

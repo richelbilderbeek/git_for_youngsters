@@ -1,4 +1,4 @@
-# 6. Fairytale on `master`
+# 6. Fairytale on `main`
 
 In this chapter, we are going to use the basic `git` workflow
 by writing a fairytale with a team.
@@ -108,7 +108,7 @@ you need to update your local repository, see below that :-)
 ```bash
 richel@N141CU:~/codeberg/git_for_youngsters$ git push
 To https://codeberg.org/richelbilderbeek/git_for_youngsters.git
- ! [rejected]        master -> master (fetch first)
+ ! [rejected]        main -> main (fetch first)
 error: failed to push some refs to 'https://codeberg.org/richelbilderbeek/git_for_youngsters.git'
 hint: Updates were rejected because the remote contains work that you do
 hint: not have locally. This is usually caused by another repository pushing
@@ -197,7 +197,7 @@ remote: Compressing objects: 100% (3/3), done.
 remote: Total 3 (delta 2), reused 0 (delta 0), pack-reused 0
 Unpacking objects: 100% (3/3), 294 bytes | 294.00 KiB/s, done.
 From https://codeberg.org/richelbilderbeek/git_for_youngsters
-   7879d89..5e32784  master     -> origin/master
+   7879d89..5e32784  main     -> origin/main
 Auto-merging README.md
 CONFLICT (content): Merge conflict in README.md
 Automatic merge failed; fix conflicts and then commit the result.

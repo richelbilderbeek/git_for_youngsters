@@ -10,6 +10,6 @@
 3  |Install Discord
 4  |Create a repository
 5  |Monologue
-6  |Fairytale on `master`
-7  |'Hello world' on `master`
+6  |Fairytale on `main`
+7  |'Hello world' on `main`
 

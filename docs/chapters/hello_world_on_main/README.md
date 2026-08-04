@@ -1,4 +1,4 @@
-# 7. 'Hello World' on `master`
+# 7. 'Hello World' on `main`
 
 In this chapter, we are going to use the basic `git` workflow
 by writing a simple program with a team.
