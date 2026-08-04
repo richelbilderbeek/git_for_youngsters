@@ -56,14 +56,6 @@ jobs:
         run: |
           cd docs/scripts || exit 42
           ./create_book_1.sh || exit 43
-          ./create_book_2.sh || exit 43
-          ./create_book_3.sh || exit 43
-          ./create_book_4.sh || exit 43
-          ./create_book_5.sh || exit 43
-          ./create_book_6.sh || exit 43
-          ./create_book_7.sh || exit 43
-          ./create_book_8.sh || exit 43
-          ./create_book_to_install.sh || exit 43
           cd -
 
       - name: Show books
@@ -75,12 +67,12 @@ jobs:
       - name: Zip books
         run: |
           cd docs/books || exit 42
-          zip processing_foer_undomar_books.zip *.pdf
+          zip git_for_youngsters_books.zip *.pdf
           cd -
 
       - name: Upload PDF to the workflow tab
         uses: actions/upload-artifact@v4
         with:
-          name: processing_foer_undomar_books.zip
-          path: books/processing_foer_undomar_books.zip
+          name: git_for_youngsters_books.zip
+          path: books/git_for_youngsters_books.zip
 
