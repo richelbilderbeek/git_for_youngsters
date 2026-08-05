@@ -2,8 +2,7 @@
 
 [![Build PDF documents](https://github.com/richelbilderbeek/git_for_youngsters/actions/workflows/build_pdfs.yaml/badge.svg?branch=master)](https://github.com/richelbilderbeek/git_for_youngsters/actions/workflows/build_pdfs.yaml)
 [![check-links](https://github.com/richelbilderbeek/git_for_youngsters/actions/workflows/check_links.yaml/badge.svg?branch=master)](https://github.com/richelbilderbeek/git_for_youngsters/actions/workflows/check_links.yaml)
-
-<!-- [![DOI](https://zenodo.org/badge/495032889.svg)](https://doi.org/10.5281/zenodo.14591xxx) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21790218.svg)](https://doi.org/10.5281/zenodo.21790218)
 
 - [Go to the nicely rendered website](https://richelbilderbeek.github.io/git_for_youngsters)
 
