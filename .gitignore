@@ -49,3 +49,7 @@ rsconnect/
 
 # Zensical website
 site/
+
+# Zensical website build output
+/site/
+.cache/
