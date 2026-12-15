@@ -7,6 +7,11 @@ repo_url = "https://github.com/richelbilderbeek/git_for_youngsters"
 repo_name = "richelbilderbeek/git_for_youngsters"
 edit_uri = "blob/main/docs/"
 
+# Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_javascript = [
+  "javascripts/goatcounter.js",
+]
+
 nav = [
   { "Welcome" = "README.md" },
   { "Chapters" = "chapters/README.md" },
