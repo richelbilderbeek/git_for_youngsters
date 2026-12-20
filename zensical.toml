@@ -12,6 +12,11 @@ extra_javascript = [
   "javascripts/goatcounter.js",
 ]
 
+# git / version control theme, see docs/stylesheets/git.css
+extra_css = [
+  "stylesheets/git.css",
+]
+
 nav = [
   { "Welcome" = "README.md" },
   { "Chapters" = "chapters/README.md" },

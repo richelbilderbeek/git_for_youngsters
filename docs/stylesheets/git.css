@@ -1,0 +1,172 @@
+/*
+ * git / version control theme for the git for youngsters website.
+ *
+ * Ideas used:
+ *  - Colours: the orange-red of the git logo, on a dark terminal
+ *  - Header: a terminal, with a small commit graph
+ *    (a branch that is merged back) on the right
+ *  - Content: a commit history line on the left,
+ *    with a commit every few lines
+ *  - Headings: commits on that line, and terminal commands
+ *  - Code blocks: a terminal
+ */
+
+:root {
+  --git-orange: #f05133;
+  --git-orange-dark: #c73e22;
+  --terminal-dark: #24292e;
+  --terminal-darker: #1b1f23;
+  --branch-blue: #3b82f6;
+  --branch-green: #22a35a;
+  --history-line: rgba(240, 81, 51, 0.35);
+}
+
+/* Colours used by the theme itself */
+[data-md-color-scheme="default"],
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: var(--terminal-dark);
+  --md-primary-fg-color--light: #30363d;
+  --md-primary-fg-color--dark: var(--terminal-darker);
+  --md-accent-fg-color: var(--git-orange);
+  --md-typeset-a-color: var(--git-orange-dark);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #ff7a5c;
+}
+
+/* Header: a terminal */
+.md-header {
+  position: relative;
+  background-color: var(--terminal-dark);
+  border-bottom: 3px solid var(--git-orange);
+}
+
+/* Site name in a monospace font, as typed in a terminal */
+.md-header__title .md-header__topic:first-child .md-ellipsis {
+  font-family: var(--md-code-font-family), monospace;
+}
+
+.md-header__title .md-header__topic:first-child .md-ellipsis::before {
+  content: "$ ";
+  color: var(--git-orange);
+}
+
+/* A small commit graph: main (orange), a branch (blue) that is merged back */
+.md-header::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  right: 6px;
+  width: 40px;
+  height: 32px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 32'%3E%3Cpath d='M4 16H36' stroke='%23f05133' stroke-width='2.5' fill='none'/%3E%3Cpath d='M10 16C14 16 14 6 18 6H24C28 6 28 16 32 16' stroke='%233b82f6' stroke-width='2.5' fill='none'/%3E%3Ccircle cx='4' cy='16' r='3.5' fill='%23f05133'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23f05133'/%3E%3Ccircle cx='21' cy='6' r='3.5' fill='%233b82f6'/%3E%3Ccircle cx='32' cy='16' r='4' fill='%23fff' stroke='%23f05133' stroke-width='2'/%3E%3C/svg%3E") no-repeat center / contain;
+  pointer-events: none;
+}
+
+/* Tabs: branches */
+.md-tabs {
+  background-color: var(--terminal-darker);
+}
+
+.md-tabs__link {
+  font-family: var(--md-code-font-family), monospace;
+}
+
+.md-tabs__link--active::before {
+  content: "* ";
+  color: var(--branch-green);
+}
+
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  color: var(--branch-green);
+  opacity: 1;
+}
+
+/* Content: the commit history, a line with a commit every 120px */
+.md-main {
+  background-image:
+    radial-gradient(circle at 1.25rem 60px, var(--git-orange) 0 5px, transparent 5.5px),
+    linear-gradient(90deg, transparent calc(1.25rem - 1.5px), var(--history-line) calc(1.25rem - 1.5px) calc(1.25rem + 1.5px), transparent calc(1.25rem + 1.5px));
+  background-size: 100% 120px, 100% 100%;
+  background-repeat: repeat-y, no-repeat;
+}
+
+/* h1: a commit message */
+.md-typeset h1 {
+  font-weight: 700;
+  padding-bottom: 0.3em;
+  border-bottom: 3px solid var(--git-orange);
+}
+
+/* h2: a commit on main */
+.md-typeset h2::before {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-right: 0.5em;
+  border-radius: 50%;
+  background: var(--git-orange);
+  box-shadow: 0 0 0 3px rgba(240, 81, 51, 0.25);
+  vertical-align: 0.1em;
+}
+
+/* h3: a commit on a branch */
+.md-typeset h3::before {
+  content: "";
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin-right: 0.5em;
+  border-radius: 50%;
+  border: 2px solid var(--branch-blue);
+  vertical-align: 0.1em;
+}
+
+/* Code blocks: a terminal */
+.md-typeset pre > code {
+  border-left: 4px solid var(--git-orange);
+}
+
+/* Images: with a thin git-coloured border */
+.md-typeset img:not(.twemoji):not([src*="logo"]):not(a img) {
+  border-radius: 4px;
+  box-shadow: 0 0 0 2px var(--git-orange);
+}
+
+/* Footer: the terminal again */
+.md-footer {
+  background-color: var(--terminal-darker);
+  border-top: 3px solid var(--git-orange);
+}
+
+/* White letters on the dark header and tabs */
+.md-header,
+.md-header .md-header__title,
+.md-header .md-header__button,
+.md-header .md-source,
+.md-tabs,
+.md-tabs__link {
+  color: #fff;
+}
+
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  color: var(--branch-green);
+}
+
+/* White letters on the dark footer */
+.md-footer,
+.md-footer__link,
+.md-footer__title,
+.md-footer__direction,
+.md-footer-meta,
+.md-footer-meta a,
+.md-copyright,
+.md-copyright a,
+html .md-footer-meta.md-typeset a:not(:focus, :hover),
+html .md-footer-meta.md-typeset a {
+  color: #fff;
+}
